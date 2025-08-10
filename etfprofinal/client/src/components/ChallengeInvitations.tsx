@@ -14,7 +14,7 @@ interface ChallengeInvitation {
 
     export default function ChallengeInvitations({ token }: ChallengeInvitationsProps) {
     const [invitations, setInvitations] = useState<ChallengeInvitation[]>([]);
-    const uri = "http://localhost:3000";
+    const uri = "http://ec2-13-50-16-156.eu-north-1.compute.amazonaws.com:3000";
 
     useEffect(() => {
         const fetchInvitations = async () => {

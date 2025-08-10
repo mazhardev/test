@@ -116,7 +116,8 @@ const AdminPanel: React.FC<AdminPanelProps> = ({ portfolio, etfs }) => {
     const [tradeFrequencies, setTradeFrequencies] = useState<TradeFrequency[]>([]);
     const [challengeCompletionRates, setChallengeCompletionRates] = useState<ChallengeCompletionRate[]>([]);
     const token = localStorage.getItem("token");
-    const uri = "http://localhost:3000";
+    // const uri = "http://ec2-13-50-16-156.eu-north-1.compute.amazonaws.com:3000";
+    const uri = "http://ec2-13-50-16-156.eu-north-1.compute.amazonaws.com:3000";
     const navigate = useNavigate();
 
     useEffect(() => {

@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
 
 // const uri = "https://finance-zqy2.onrender.com";
-const uri = "http://localhost:3000"; 
+const uri = "http://ec2-13-50-16-156.eu-north-1.compute.amazonaws.com:3000"; 
 
 function Login({ onLogin }) {
   const [email, setEmail] = useState("");

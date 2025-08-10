@@ -51,7 +51,7 @@ function App() {
   const [error, setError] = useState<string | null>(null);
   const [accountBalance, setAccountBalance] = useState<number>(0);
 
-  const uri = "http://localhost:3000";
+  const uri = "http://ec2-13-50-16-156.eu-north-1.compute.amazonaws.com:3000";
 
   const handleLogin = (newToken: string, newName: string, newUserId: string) => {
     setToken(newToken);
